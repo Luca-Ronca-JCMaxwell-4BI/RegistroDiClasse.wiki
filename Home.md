@@ -27,3 +27,11 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 <p>I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.</p>
 <p>I2. I dati degli utenti verranno salvati su file.</p>
 <p>I3. Al primo accesso, che sia un utente Studente o Professore, si dovrà inserire una password che sarà univoca. Successivamente la si può modificare con una propria password.</p>
+
+##Architettura
+
+- Macro Blocchi
+Interfaccia utente,
+Struttura dati
+- Scomposizione in componenti semplici
+I macro blocchi corrispondono ai componenti semplici.
