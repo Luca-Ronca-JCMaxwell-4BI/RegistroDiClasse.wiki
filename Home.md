@@ -39,3 +39,5 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 <p>Il blocco Professori è composto dai seguenti metodi:</p>
 - InserireVoti;
 </br>
+- TogliereVoti;
+</br>
