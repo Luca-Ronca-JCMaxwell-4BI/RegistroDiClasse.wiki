@@ -30,8 +30,10 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 
 ##Architettura
 
-- Macro Blocchi
-Interfaccia utente,
-Struttura dati
-- Scomposizione in componenti semplici
-I macro blocchi corrispondono ai componenti semplici.
+<p>Il programma <b>Registro Elettronico</b> avrà un macro blocco che si chiama RegistroElettronico, a sua volta sarà diviso in due blocchi "più piccoli" quello relativo agli utenti <b>Studenti</b> e relativo agli utenti <b>Professori</b>. 
+Il blocco RegistroElettronico è composto dai seguenti metodi:
+- CalcolaMedia;
+- CalcolaStatoStudente;
+- 
+Il blocco Professori è composto dai seguenti metodi:
+- InserireVoti;
