@@ -18,7 +18,7 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 <p>E1. Registro Elettronico deve memorizzare in maniera non volatile le votazioni di ogni studente per ogni materia.</p>
 <p>E2. Due tipologie distinte di utenti: studente e professore.</p>
 <p>E3. Ogni utente studente può vedere la media di tutti gli utenti studente, ma può vedere solo le proprie valutazioni e il proprio stato (Promosso/Rischio di bocciatura).</p>
-<p>E4. Ogni utente professore può vedere i voti e le medie di tutti i gli utenti studente, può aggiungere voti della sua materia e può vedere lo stato di ogni utente studente (Promosso/Rischio di bocciatura).</p>
+<p>E4. Ogni utente professore può vedere i voti e le medie di tutti i gli utenti studente, può aggiungere voti della sua materia ed eventualmente toglierne e può vedere lo stato di ogni utente studente (Promosso/Rischio di bocciatura).</p>
 <p>E5. Ogni utente avrà un proprio account con username e password.</p>
 <p>E6. L’accesso può essere eseguito da un utente per volta.</p>
 
