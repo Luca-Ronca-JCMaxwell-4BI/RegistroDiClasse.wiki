@@ -30,10 +30,12 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 
 ##Architettura
 
-<p>Il programma <b>Registro Elettronico</b> avrà un macro blocco che si chiama RegistroElettronico, a sua volta sarà diviso in due blocchi "più piccoli" quello relativo agli utenti <b>Studenti</b> e relativo agli utenti <b>Professori</b>. 
-Il blocco RegistroElettronico è composto dai seguenti metodi:
+<p>Il programma <b>Registro Elettronico</b> avrà un macro blocco che si chiama RegistroElettronico, a sua volta sarà diviso in due blocchi "più piccoli" quello relativo agli utenti <b>Studenti</b> e relativo agli utenti <b>Professori</b>.</p>
+<p>Il blocco RegistroElettronico è composto dai seguenti metodi:</p>
 - CalcolaMedia;
+</br>
 - CalcolaStatoStudente;
-- 
-Il blocco Professori è composto dai seguenti metodi:
+</br>
+<p>Il blocco Professori è composto dai seguenti metodi:</p>
 - InserireVoti;
+</br>
