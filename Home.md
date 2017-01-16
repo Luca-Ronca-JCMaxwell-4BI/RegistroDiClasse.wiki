@@ -12,17 +12,3 @@ Siamo una piccola scuola (1 classe sola), e vorremmo trasformare il registro da 
 
 <p>D1. Quanti utenti possono accedere al registro contemporaneamente?</p>
 Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente alla volta potrà accedere al registro.
-
-##Architettura
-
-<p>Il programma <b>Registro Elettronico</b> avrà un macro blocco che si chiama RegistroElettronico, a sua volta sarà diviso in due blocchi "più piccoli" quello relativo agli utenti <b>Studenti</b> e relativo agli utenti <b>Professori</b>.</p>
-<p>Il blocco RegistroElettronico è composto dai seguenti metodi:</p>
-- CalcolaMedia;
-</br>
-- CalcolaStatoStudente;
-</br>
-<p>Il blocco Professori è composto dai seguenti metodi:</p>
-- InserireVoti;
-</br>
-- TogliereVoti;
-</br>
