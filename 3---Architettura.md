@@ -13,3 +13,5 @@
 <p>La classe <b>Admin</b>:</p>
 <p>- creerà gli account degli studenti;</p>
 <p>- creerà gli account dei professori;</p>
+<p>- eliminerà gli account degli studenti;</p>
+<p>- eliminerà gli account dei professori;</p>
